@@ -171,7 +171,7 @@ export default function BookViewer({ pages, targetPageNum, onPageTurned }: BookV
     <Page key="dedicatoria" number={1} leftPage={false}>
         <div className="inner-page w-full h-full flex items-center justify-center p-8 bg-[#fdfaf6]">
           <p className="font-serif italic text-gray-500 text-xl text-center leading-relaxed">
-              "Desde el primer momento nos amamos y siempre estaremos el uno para el otr. Y que sirva este libro para guardar todo y cada uno de nuestros recuerdos juntos."
+              "Desde el primer momento nos amamos y siempre estaremos el uno para el otro. Y que sirva este libro para guardar todo y cada uno de nuestros recuerdos juntos."
           </p>
         </div>
     </Page>,
