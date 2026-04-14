@@ -7,7 +7,7 @@ export default function Login({ onLogin }: { onLogin: () => void }) {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (password === 'libro2026') {
+    if (password === 'cuchufletos') {
       onLogin();
     } else {
       setError(true);
