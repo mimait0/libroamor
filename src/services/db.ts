@@ -32,7 +32,7 @@ export async function uploadNewPage(file: File, pageData: Omit<BookPageData, 'id
   const fileName = `${Date.now()}_${Math.random().toString(36).substring(7)}.${fileExt}`;
 
   // 2. Subir imagen a Storage
-  const { error: uploadError, data: uploadData } = await supabase.storage
+  const { error: uploadError } = await supabase.storage
     .from(BUCKET_NAME)
     .upload(fileName, file);
 
